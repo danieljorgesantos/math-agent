@@ -1,0 +1,1 @@
+since math is deterministic, everything already exists. an agent can brute force maths. the only problem is time and cataloging. time will be solved, with well, time, how to catalog that knowlegde will show us mysteries we never saw before. to catalog you need to see, and to see, the agent needs to open his eyes.
